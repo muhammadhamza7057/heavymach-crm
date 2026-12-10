@@ -328,6 +328,7 @@ This file lists every English and Urdu string from src/locales/en.json and src/l
 | landing.callUs | Call us | کال کریں |
 | landing.whatsappUs | WhatsApp us | واٹس ایپ کریں |
 | landing.photoPlaceholder | Dealership yard photos will appear here | ڈیلرشپ یارڈ کی تصاویر یہاں لگائی جائیں گی |
+| landing.photoAlt | Heavy machinery dealership yard with excavators, wheel loaders, road rollers, and dump trucks lined up for sale | بھاری مشینری ڈیلرشپ یارڈ جہاں ایکسکیویٹر، وہیل لوڈر، رولر اور ڈمپر ٹرک فروخت کے لیے کھڑے ہیں |
 | landing.whatWeSell | Machines we sell | ہم کون سی مشینیں بیچتے ہیں |
 | landing.howItWorksTitle | How buying on installments works | قسطوں پر خریداری کا طریقہ |
 | landing.howItWorksSubtitle | Four clear steps before you take a machine to work. | مشین لینے سے پہلے چار آسان مرحلے۔ |
