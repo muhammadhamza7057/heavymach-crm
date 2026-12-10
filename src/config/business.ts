@@ -1,4 +1,5 @@
 import type { MachineCategory } from '@/data/types'
+import dealershipYardPhoto from '@/assets/dealership-yard.jpg'
 
 export interface BusinessCategoryConfig {
   id: MachineCategory
@@ -25,6 +26,7 @@ export interface BusinessConfig {
   openingHoursUr: string
   seoTitle: string
   seoDescription: string
+  yardImageUrl?: string
   categories: BusinessCategoryConfig[]
 }
 
@@ -50,6 +52,7 @@ export const BUSINESS_CONFIG: BusinessConfig = {
   seoTitle: 'PLACEHOLDER BUSINESS NAME — Heavy Machinery on Monthly Payments',
   seoDescription:
     'PLACEHOLDER DESCRIPTION: Heavy machinery dealership offering excavators, loaders, rollers, dump trucks, forklifts, and cranes on monthly installments.',
+  yardImageUrl: dealershipYardPhoto,
   categories: [
     { id: 'excavator', en: 'Excavators', ur: 'ایکسکیویٹر' },
     { id: 'loader', en: 'Loaders', ur: 'لوڈر' },

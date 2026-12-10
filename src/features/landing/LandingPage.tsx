@@ -152,15 +152,30 @@ export function LandingPage() {
               </div>
             </Stack>
 
-            {/* Neutral Photo Placeholder (desktop & mobile) */}
-            <div className="rounded-[24px] border border-[var(--line)] bg-[var(--surface-soft)] min-h-[260px] lg:min-h-[360px] p-8 flex flex-col items-center justify-center text-center gap-4">
-              <div className="h-20 w-20 rounded-full bg-[var(--surface)] border border-[var(--line)] flex items-center justify-center text-[var(--ink-soft)]">
-                <ImageIcon size={36} strokeWidth={1.75} aria-hidden="true" />
+            {/* Dealership Yard Visual */}
+            {BUSINESS_CONFIG.yardImageUrl ? (
+              <div className="overflow-hidden rounded-[24px] border border-[var(--line)] bg-[var(--surface-soft)] aspect-[4/3] [box-shadow:var(--shadow-card)]">
+                <img
+                  src={BUSINESS_CONFIG.yardImageUrl}
+                  alt={t('landing.photoAlt')}
+                  width={1024}
+                  height={768}
+                  loading="eager"
+                  decoding="async"
+                  fetchPriority="high"
+                  className="w-full h-full object-cover block"
+                />
               </div>
-              <p className="text-[16px] font-medium text-[var(--ink-soft)] max-w-xs">
-                {t('landing.photoPlaceholder')}
-              </p>
-            </div>
+            ) : (
+              <div className="rounded-[24px] border border-[var(--line)] bg-[var(--surface-soft)] min-h-[260px] lg:min-h-[360px] p-8 flex flex-col items-center justify-center text-center gap-4">
+                <div className="h-20 w-20 rounded-full bg-[var(--surface)] border border-[var(--line)] flex items-center justify-center text-[var(--ink-soft)]">
+                  <ImageIcon size={36} strokeWidth={1.75} aria-hidden="true" />
+                </div>
+                <p className="text-[16px] font-medium text-[var(--ink-soft)] max-w-xs">
+                  {t('landing.photoPlaceholder')}
+                </p>
+              </div>
+            )}
           </div>
         </section>
 
