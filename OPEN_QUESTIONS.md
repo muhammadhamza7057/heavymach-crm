@@ -135,7 +135,7 @@ Questions or assumptions that need client confirmation before the backend is bui
 
 ## 15. Public dealership details (`src/config/business.ts`)
 
-**Assumption made:** Public landing page details (`name`, `shortName`, `phone`, `whatsapp`, `address`, `city`, `openingHours`, `heroHeadline`, `heroSubtitle`) are stored in `src/config/business.ts` using explicit `PLACEHOLDER` strings. `warnIfPlaceholdersInDev()` logs a single warning in `import.meta.env.DEV` only so production preview builds have zero console warnings. A watermark-free sample yard photograph (`src/assets/dealership-yard.jpg`) is wired into `BUSINESS_CONFIG.yardImageUrl` and can be swapped with real dealership photos before launch.
+**Assumption made:** Public landing page details (`name`, `shortName`, `phone`, `whatsapp`, `address`, `city`, `openingHours`, `heroHeadline`, `heroSubtitle`) are stored in `src/config/business.ts` using explicit `PLACEHOLDER` strings. `warnIfPlaceholdersInDev()` logs a single warning in `import.meta.env.DEV` only so production preview builds have zero console warnings. A watermark-free sample yard photograph (`src/assets/dealership-yard.jpg`) is wired into `BUSINESS_CONFIG.yardImageUrl`, and the Google Maps pin (`https://goo.gl/maps/WaJ1EioKKeURZ56E6?g_st=awb`, coordinates `34.489387, 71.901321`) is wired into `BUSINESS_CONFIG.mapUrl` and `mapEmbedUrl`.
 
 **Question for client:** Please provide the real dealership name, phone number, WhatsApp number, physical address, opening hours, and yard/machine photos before going live.
 

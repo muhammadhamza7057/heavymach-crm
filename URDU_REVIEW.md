@@ -356,6 +356,9 @@ This file lists every English and Urdu string from src/locales/en.json and src/l
 | landing.phoneLabel | Phone | فون |
 | landing.whatsappLabel | WhatsApp | واٹس ایپ |
 | landing.hoursLabel | Opening hours | کھلنے کے اوقات |
+| landing.openMaps | Open in Google Maps | گوگل میپس میں کھولیں |
+| landing.mapTitle | Dealership location on Google Maps | گوگل میپس پر ڈیلرشپ کا مقام |
+| landing.coordinatesLabel | Pin: {{coords}} | مقام: {{coords}} |
 | landing.mapPlaceholder | Map will appear here once address is confirmed | پتہ طے ہونے پر نقشہ یہاں نظر آئے گا |
 | design.title | Design System | ڈیزائن سسٹم |
 | design.subtitle | Layout primitives, typography, colors, and controls in Light, Dark, English, and Urdu. | روشن، گہرے، انگریزی اور اردو میں تمام بنیادی حصے۔ |
