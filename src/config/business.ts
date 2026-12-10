@@ -27,6 +27,9 @@ export interface BusinessConfig {
   seoTitle: string
   seoDescription: string
   yardImageUrl?: string
+  mapUrl?: string
+  mapEmbedUrl?: string
+  mapCoordinates?: string
   categories: BusinessCategoryConfig[]
 }
 
@@ -53,6 +56,9 @@ export const BUSINESS_CONFIG: BusinessConfig = {
   seoDescription:
     'PLACEHOLDER DESCRIPTION: Heavy machinery dealership offering excavators, loaders, rollers, dump trucks, forklifts, and cranes on monthly installments.',
   yardImageUrl: dealershipYardPhoto,
+  mapUrl: 'https://goo.gl/maps/WaJ1EioKKeURZ56E6?g_st=awb',
+  mapEmbedUrl: 'https://maps.google.com/maps?q=34.489387,71.901321&z=15&output=embed',
+  mapCoordinates: '34.489387, 71.901321',
   categories: [
     { id: 'excavator', en: 'Excavators', ur: 'ایکسکیویٹر' },
     { id: 'loader', en: 'Loaders', ur: 'لوڈر' },

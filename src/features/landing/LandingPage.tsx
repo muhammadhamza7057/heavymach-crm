@@ -2,7 +2,7 @@ import { useEffect, useMemo } from 'react'
 import { useTranslation } from 'react-i18next'
 import {
   Phone, MessageSquare, LogIn, Wrench, Truck, HardHat,
-  Construction, Forklift, MapPin, Clock, ImageIcon,
+  Construction, Forklift, MapPin, Clock, ImageIcon, Navigation,
 } from 'lucide-react'
 import { BUSINESS_CONFIG, warnIfPlaceholdersInDev } from '@/config/business'
 import { generatePlan } from '@/lib/installments'
@@ -331,18 +331,62 @@ export function LandingPage() {
                 >
                   {t('landing.whatsappUs')}
                 </AnchorButton>
+                {BUSINESS_CONFIG.mapUrl && (
+                  <AnchorButton
+                    href={BUSINESS_CONFIG.mapUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    variant="secondary"
+                    size="md"
+                    leftIcon={<Navigation size={18} />}
+                  >
+                    {t('landing.openMaps')}
+                  </AnchorButton>
+                )}
               </Row>
             </Card>
 
-            {/* Map placeholder */}
-            <div className="rounded-[20px] border border-[var(--line)] bg-[var(--surface-soft)] min-h-[240px] p-6 flex flex-col items-center justify-center text-center gap-3">
-              <div className="h-14 w-14 rounded-full bg-[var(--surface)] border border-[var(--line)] flex items-center justify-center text-[var(--ink-soft)]">
-                <MapPin size={28} aria-hidden="true" />
+            {/* Location Map */}
+            {BUSINESS_CONFIG.mapEmbedUrl ? (
+              <div className="rounded-[20px] border border-[var(--line)] bg-[var(--surface)] overflow-hidden min-h-[280px] flex flex-col [box-shadow:var(--shadow-card)]">
+                <iframe
+                  src={BUSINESS_CONFIG.mapEmbedUrl}
+                  title={t('landing.mapTitle')}
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  allowFullScreen
+                  className="w-full flex-1 min-h-[240px] border-0 bg-[var(--surface-soft)]"
+                />
+                {BUSINESS_CONFIG.mapUrl && (
+                  <div className="px-4 py-3 border-t border-[var(--line)] bg-[var(--surface)] flex items-center justify-between gap-3 flex-wrap">
+                    {BUSINESS_CONFIG.mapCoordinates && (
+                      <span className="text-[14px] font-medium text-[var(--ink-soft)] tabular-nums" dir="ltr">
+                        {BUSINESS_CONFIG.mapCoordinates}
+                      </span>
+                    )}
+                    <AnchorButton
+                      href={BUSINESS_CONFIG.mapUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      variant="quiet"
+                      size="sm"
+                      leftIcon={<Navigation size={18} />}
+                    >
+                      {t('landing.openMaps')}
+                    </AnchorButton>
+                  </div>
+                )}
               </div>
-              <p className="text-[15px] font-medium text-[var(--ink-soft)] max-w-xs">
-                {t('landing.mapPlaceholder')}
-              </p>
-            </div>
+            ) : (
+              <div className="rounded-[20px] border border-[var(--line)] bg-[var(--surface-soft)] min-h-[240px] p-6 flex flex-col items-center justify-center text-center gap-3">
+                <div className="h-14 w-14 rounded-full bg-[var(--surface)] border border-[var(--line)] flex items-center justify-center text-[var(--ink-soft)]">
+                  <MapPin size={28} aria-hidden="true" />
+                </div>
+                <p className="text-[15px] font-medium text-[var(--ink-soft)] max-w-xs">
+                  {t('landing.mapPlaceholder')}
+                </p>
+              </div>
+            )}
           </div>
         </section>
       </main>

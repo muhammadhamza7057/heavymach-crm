@@ -414,6 +414,9 @@
     "phoneLabel": "Phone",
     "whatsappLabel": "WhatsApp",
     "hoursLabel": "Opening hours",
+    "openMaps": "Open in Google Maps",
+    "mapTitle": "Dealership location on Google Maps",
+    "coordinatesLabel": "Pin: {{coords}}",
     "mapPlaceholder": "Map will appear here once address is confirmed"
   },
   "design": {

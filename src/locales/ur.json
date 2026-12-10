@@ -414,6 +414,9 @@
     "phoneLabel": "فون",
     "whatsappLabel": "واٹس ایپ",
     "hoursLabel": "کھلنے کے اوقات",
+    "openMaps": "گوگل میپس میں کھولیں",
+    "mapTitle": "گوگل میپس پر ڈیلرشپ کا مقام",
+    "coordinatesLabel": "مقام: {{coords}}",
     "mapPlaceholder": "پتہ طے ہونے پر نقشہ یہاں نظر آئے گا"
   },
   "design": {
